@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+}
+.calculator{
+    background-color: gray;
+    padding:20px;
+    max-width: 400px;
+    margin:auto;
+    border:solid lightgrey;
+    box-shadow: 0 2px 5px ;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+#result{
+    width:100%;
+    padding:20px;
+    border-radius: 10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.3)
+    inset;
+    border: none;
+    font-size: 24px;
+    
+
+}
+.buttons{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap:5px;
+    padding:10px;
+    font-size: 24px;
+    
+}
+.operator{
+    border-radius: 5px;
+    width:100%;
+    padding:15px;
+    
+}
+.number{
+    border-radius: 5px;
+    padding:15px;
+     background-color:slateblue;
+}
+button{
+    cursor:pointer;
+    transition: background-color 0.3s ;
+    font-size: 24px;
+    border:none;
+    box-shadow: 0 2px 5px;
+    
+}
+button:hover{
+    background-color:lightcyan;
+
+}
+#clear{
+    background-color:red;
+}
+#percentage{
+    background-color: red;
+}
+#divisor{
+    background-color:red;
+}
+#multiplier{
+    background-color: red;
+}
+#subtractor{
+    background-color: red;
+}
+#dot{
+    background-color: red;
+}
+#equal{
+    background-color: slateblue;
+    
+}
+#add{
+    background-color: red;
+}
+
